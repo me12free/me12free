@@ -46,7 +46,7 @@
   <a href="mailto:johnewoi72@gmail.com">
     <img src="https://img.shields.io/badge/Email-johnewoi72%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/john-ekiru-2797a01b3" target="_blank">
+  <a href="https://www.linkedin.com/in/john-ekiru" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://ewoibuilds.com" target="_blank">
