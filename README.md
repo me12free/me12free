@@ -35,5 +35,5 @@ Full-stack software engineer in Nairobi. I build production systems end to end, 
 
 #### Activity
 
-<p><img height="150" src="https://github-readme-stats.vercel.app/api?username=me12free&show_icons=true&theme=transparent&card_width=340&hide_border=true&include_all_commits=true&hide_rank=true&hide_title=true" alt="GitHub stats" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=me12free&layout=compact&card_width=300&theme=transparent&hide_border=true&langs_count=8" alt="Top languages" /></p>
+<p><img src="https://github-readme-stats.vercel.app/api?username=me12free&show_icons=true&theme=transparent&card_width=340&hide_border=true&include_all_commits=true&hide_rank=true&hide_title=true" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=me12free&layout=compact&card_width=300&theme=transparent&hide_border=true&langs_count=8" alt="Top languages" /></p>
