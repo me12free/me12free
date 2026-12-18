@@ -1,6 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:7B68EE,100:F54E00&height=140&section=header" width="100%" alt="" />
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=700&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+John+Ekiru;Full-Stack+Software+Engineer;Payments+and+Fintech+Systems;Next.js+%7C+TypeScript+%7C+Python+%7C+Laravel" alt="Hi, I'm John Ekiru. Full-Stack Software Engineer" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=700&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+John+Ekiru+Ewoi;Full-Stack+Software+Engineer;Payments+and+Fintech+Systems;Next.js+%7C+TypeScript+%7C+Python+%7C+Laravel" alt="Hi, I'm John Ekiru Ewoi. Full-Stack Software Engineer" /></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/john-ekiru"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
