@@ -23,7 +23,7 @@ Full-stack software engineer in Nairobi. I build production systems end to end, 
 
 #### Stack
 
-| | |
+| Area | Tools |
 |---|---|
 | Languages | <img src="https://img.shields.io/badge/TypeScript-1F2328?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-1F2328?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/badge/Python-1F2328?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PHP-1F2328?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/SQL-1F2328?style=flat-square" alt="SQL" /> |
 | Frontend | <img src="https://img.shields.io/badge/Next.js-1F2328?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/React-1F2328?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-1F2328?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Vite-1F2328?style=flat-square&logo=vite&logoColor=white" alt="Vite" /> |
@@ -35,5 +35,5 @@ Full-stack software engineer in Nairobi. I build production systems end to end, 
 
 #### Activity
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=me12free&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&hide_rank=true&hide_title=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=me12free&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top languages" />
+<p><img height="150" src="https://github-readme-stats.vercel.app/api?username=me12free&show_icons=true&theme=transparent&card_width=340&hide_border=true&include_all_commits=true&hide_rank=true&hide_title=true" alt="GitHub stats" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=me12free&layout=compact&card_width=300&theme=transparent&hide_border=true&langs_count=8" alt="Top languages" /></p>
